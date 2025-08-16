@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Explorer</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+    /* Navbar */
+    .navbar {
+      background: #0077b6;
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+    }
+    .nav-link:hover {
+      text-decoration: underline;
+    }
+    /* Hero */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+    /* Section */
+    section {
+      padding: 60px 0;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: 700;
+    }
+    /* Cards */
+    .card img {
+      height: 220px;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+    .card:hover img {
+      transform: scale(1.05);
+    }
+    .card {
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    /* Footer */
+    footer {
+      background: #023e8a;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Travel Explorer</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div>
+      <h1>Explore The World With Us</h1>
+      <p>Discover amazing destinations & cultures</p>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section id="destinations">
+    <div class="container">
+      <h2>Popular Destinations</h2>
+      <div class="row g-4">
+        <!-- Goa Beach -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://www.shoreexcursionsgroup.com/img/tour/ASGOBEACHBEERTOUR-2.jpg" class="card-img-top" alt="Goa Beach">
+            <div class="card-body">
+              <h5 class="card-title">Goa Beach</h5>
+              <p class="card-text">Relax on the sunny beaches of Goa, India.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Maldives -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixid=Mn" class="card-img-top" alt="Maldives Beach">
+            <div class="card-body">
+              <h5 class="card-title">Maldives Beach</h5>
+              <p class="card-text">Enjoy the crystal clear waters of Maldives.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Kedarnath -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nqbOX3C9e0zJWyrFc_p9F5YWttCraFQo6lXBmSLbbC2dQZ1rnyG0IBaMxpiJEBAUe0icJ9vkdbkSrsFCebhqCe5xZOyAGTUudZUsOQ4Ejvcgvlzl674RJ6u0xXG4f2tTCh59iH7OQ=s1360-w1360-h1020-rw" class="card-img-top" alt="Kedarnath Temple">
+            <div class="card-body">
+              <h5 class="card-title">Kedarnath Temple</h5>
+              <p class="card-text">Seek peace at Kedarnath Temple, India.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Angkor Wat -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://lp-cms-production.imgix.net/2025-01/Cambodia-Angkor-Wat-Waj-shutterstockRF312461543-crop.jpg?auto=format,compress&q=72&w=1440&h=810&fit=crop" class="card-img-top" alt="Angkor Wat">
+            <div class="card-body">
+              <h5 class="card-title">Angkor Wat</h5>
+              <p class="card-text">Explore the majestic Angkor Wat in Cambodia.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Taj Mahal -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0252_0008-1200-630-20250108121530.jpg" class="card-img-top" alt="Taj Mahal">
+            <div class="card-body">
+              <h5 class="card-title">Taj Mahal</h5>
+              <p class="card-text">Discover India's Taj Mahal and cultural heritage.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Tokyo Tower -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c" class="card-img-top" alt="Tokyo Tower">
+            <div class="card-body">
+              <h5 class="card-title">Tokyo Tower</h5>
+              <p class="card-text">Visit Tokyo Tower and Mount Fuji in Japan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" style="background:#f8f9fa;">
+    <div class="container">
+      <h2>About Us</h2>
+      <p class="text-center">We are passionate travelers dedicated to bringing you the best destinations and travel tips from around the world. Our goal is to make your journeys unforgettable and full of adventure.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control" placeholder="Your Name">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="Your Email">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Travel Explorer | Made with ❤️ for Travel Lovers</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
